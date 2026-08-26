@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use the published work, please cite the OCEANS 2025 paper."
+title: "Snapshot Hyperspectral Imaging for Underwater Object Segmentation"
+type: conference-paper
+authors:
+  - family-names: Antal
+    given-names: Aba
+  - family-names: Valeriani
+    given-names: Ulisse
+  - family-names: Lenk
+    given-names: Alfred H.
+  - family-names: Radko
+    given-names: Ivan
+  - family-names: Sørensen
+    given-names: Fredrik F.
+  - family-names: Liniger
+    given-names: Jesper
+  - family-names: Mai
+    given-names: Christian
+year: 2025
+doi: 10.1109/OCEANS58557.2025.11104586
